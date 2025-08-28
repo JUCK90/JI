@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOVE CARS</title>
+<style>
+:root {
+  --bg:#071025; --card:#0f1724cc; --muted:#9aa0a6; --text:#e6eef8; --card-radius:16px;
+}
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial,sans-serif; background:var(--bg); color:var(--text); }
+.gallery { max-width:1200px; margin:40px auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; padding:0 20px; }
+.car-card { background:var(--card); border-radius:var(--card-radius); padding:14px; box-shadow:0 10px 30px #00000066; }
+.car-card h3 { margin:8px 0; font-size:18px; }
+.specs { color: var(--muted); font-size:14px; line-height:1.45; }
+.image-box { width:100%; height:180px; border-radius:12px; background:#0b1628; display:flex; align-items:center; justify-content:center; overflow:hidden; margin-bottom:10px; position:relative; cursor:default; transition: transform .2s, box-shadow .3s; }
+.image-box img { width:100%; height:100%; object-fit:cover; display:block; }
+.image-box.empty { border:2px dashed rgba(255,255,255,0.06); color: var(--muted); font-size:14px; display:flex; align-items:center; justify-content:center; cursor:pointer; }
+.image-box.empty:hover { transform: scale(1.05); box-shadow: 0 10px 25px rgba(255,255,255,0.3); }
+.hidden { display:none; }
+</style>
+</head>
+<body>
+
+<h1 style="text-align:center; margin-top:20px;">LOVE CARS</h1>
+
+<main class="gallery">
+
+<!-- Tesla Model 3 -->
+<article class="car-card">
+  <div class="image-box" data-preview>
+    <img src="images/tesla-model3.jpg" alt="Tesla Model 3">
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Tesla Model 3 Long Range</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Electric Sedan</div>
+    <div><strong>Powertrain:</strong> Dual-Motor AWD</div>
+    <div><strong>Horsepower:</strong> 498 hp</div>
+    <div><strong>Price:</strong> ~$47,490</div>
+  </div>
+</article>
+
+<!-- Ford F-150 -->
+<article class="car-card">
+  <div class="image-box" data-preview>
+    <img src="images/ford-f150.jpg" alt="Ford F-150 Lightning">
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Ford F-150 Lightning</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Electric Pickup Truck</div>
+    <div><strong>Powertrain:</strong> Dual-Motor AWD</div>
+    <div><strong>Horsepower:</strong> 580 hp</div>
+    <div><strong>Price:</strong> ~$54,995</div>
+  </div>
+</article>
+
+<!-- Mercedes S-Class -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Mercedes-Benz S-Class (S580 4MATIC)</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Luxury Sedan</div>
+    <div><strong>Engine:</strong> 4.0L V8 Biturbo + Mild Hybrid</div>
+    <div><strong>Horsepower:</strong> 496 hp</div>
+    <div><strong>Price:</strong> ~$124,000</div>
+  </div>
+</article>
+
+<!-- Toyota Corolla Hybrid -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Toyota Corolla Hybrid</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Compact Sedan (Hybrid)</div>
+    <div><strong>Horsepower:</strong> 138 hp</div>
+    <div><strong>Price:</strong> ~$23,500</div>
+  </div>
+</article>
+
+<!-- BMW iX -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>BMW iX xDrive50</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Electric Luxury SUV</div>
+    <div><strong>Horsepower:</strong> 516 hp</div>
+    <div><strong>Price:</strong> ~$87,100</div>
+  </div>
+</article>
+
+<!-- Honda Civic Type R -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Honda Civic Type R</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Hot Hatch / Performance</div>
+    <div><strong>Horsepower:</strong> 315 hp</div>
+    <div><strong>Price:</strong> ~$44,795</div>
+  </div>
+</article>
+
+<!-- Porsche 911 -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Porsche 911 Carrera</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Sports Car</div>
+    <div><strong>Horsepower:</strong> 379 hp</div>
+    <div><strong>Price:</strong> ~$114,400</div>
+  </div>
+</article>
+
+<!-- Hyundai Ioniq 5 -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Hyundai Ioniq 5</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Electric Crossover</div>
+    <div><strong>Horsepower:</strong> Up to 320 hp</div>
+    <div><strong>Price:</strong> ~$41,800</div>
+  </div>
+</article>
+
+<!-- Jeep Wrangler -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Jeep Wrangler Rubicon 392</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Off-Road SUV</div>
+    <div><strong>Horsepower:</strong> 470 hp</div>
+    <div><strong>Price:</strong> ~$92,140</div>
+  </div>
+</article>
+
+<!-- Lexus RX 350h -->
+<article class="car-card">
+  <div class="image-box empty" data-preview>
+    Click to upload image
+    <input type="file" class="hidden" accept="image/*">
+  </div>
+  <h3>Lexus RX 350h</h3>
+  <div class="specs">
+    <div><strong>Type:</strong> Hybrid Luxury SUV</div>
+    <div><strong>Horsepower:</strong> 246 hp</div>
+    <div><strong>Price:</strong> ~$51,800</div>
+  </div>
+</article>
+
+</main>
+
+<script>
+// ADMIN PREVIEW MODE
+const previewMode = true; // set false for live site
+
+if(previewMode){
+  document.querySelectorAll('.image-box[data-preview]').forEach(box => {
+    const input = box.querySelector('input[type="file"]');
+    box.addEventListener('click', () => input.click());
+    input.addEventListener('change', e => {
+      const file = e.target.files[0];
+      if(!file) return;
+      const reader = new FileReader();
+      reader.onload = () => { box.innerHTML = `<img src="${reader.result}" alt="Car image">`; };
+      reader.readAsDataURL(file);
+    });
+  });
+}else{
+  document.querySelectorAll('.image-box[data-preview]').forEach(box => {
+    box.style.cursor='default';
+    box.removeAttribute('data-preview');
+  });
+}
+</script>
+
+</body>
+</html>
